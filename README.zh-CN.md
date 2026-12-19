@@ -56,3 +56,9 @@
 
 ## License
 MIT
+
+## 背景阅读
+- [把人生托管到 GitHub：写给 Agent 时代的个人数据架构](https://zoe.im/blog/把人生托管到-github/)（中文）
+- [Host your life on GitHub: a personal data architecture for the agent era](https://zoe.im/en/blog/host-your-life-on-github/)（English）
+
+这套机制的来历与为什么这样设计，见上面两篇。模板解决「怎么做」，文章讲「为什么」。
