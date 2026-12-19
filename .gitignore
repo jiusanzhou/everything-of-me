@@ -1,0 +1,10 @@
+# 私密内容永不入库
+🔒secr/
+🔒works/
+.env
+*.env
+*.key
+*.pem
+credentials/
+secrets/
+.DS_Store
