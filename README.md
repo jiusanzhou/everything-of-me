@@ -60,5 +60,6 @@ MIT
 ## Background Reading
 - [把人生托管到 GitHub：写给 Agent 时代的个人数据架构](https://zoe.im/blog/把人生托管到-github/) (中文)
 - [Host your life on GitHub: a personal data architecture for the agent era](https://zoe.im/en/blog/host-your-life-on-github/) (English)
+- [1 Hour Guide](https://1hour.guide) — hands-on tutorials distilled from this workflow: learn anything in 1 hour (bilingual)
 
 Where this system came from and why it is designed this way. The template answers *how*; the posts answer *why*.
